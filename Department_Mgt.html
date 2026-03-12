@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Department Management</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+    <style>
+      .bt{
+        position: relative;
+        left: 800px;
+        top: -30px; 
+        width: 100px;
+        height: 40px;
+        background-color: rgb(166, 196, 231);
+        border-style: none;
+        border-radius: 20px;
+      }
+
+
+
+      .heading{
+        position:absolute;
+        top: 80px;
+      }
+
+      .next{
+        position: relative;
+        top: 200px;
+        left: 350px;
+      }
+
+
+
+      .t1{
+            position: relative;
+            top: 100px;
+            left: 100px;
+            border-collapse: collapse;
+            width: 80%;
+            padding: 10px;
+        }
+
+
+        th, td {
+       border: 1px solid #ccc;
+       padding: 8px;
+       text-align: left;
+       padding-left: 20px;
+      }
+
+
+  th {
+    background-color: #f0f0f0;
+  }
+    
+      
+
+
+
+    </style>
+</head>
+
+<body>
+  <div class="container-fluid" style="position: relative; ">
+
+    <!-- header -->
+    <div class="row">
+      <div class="col-12" style="">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#">Institution Name</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+
+    <!-- body -->
+    <div class="row">
+      <div class="col-2">
+        <ul class="list-group">
+          <li class="list-group-item"><a href="manage_qa.php" target="_blank">Questions</a></li>
+          <li class="list-group-item"><a href="Staff_Mgt.html" target="_blank">Staff</a></li>
+          <li class="list-group-item"><a href="manage_forms.html">Forms</a></li>
+          <li class="list-group-item"><a href="Department_Mgt.html" target="_blank">Department</a></li>
+        </ul>
+      </div>
+      <div class="col-10">
+
+
+
+        
+      <div class="heading">
+        <h3 style="">Department Management</h3>
+
+        <a href="add_dep.html" target="_blank">
+        
+          <button class="bt" > Add</button>
+      </div>
+    </a>
+
+
+          
+    <table class="t1 mt-5" style="">
+      <thead>
+        <tr>
+          <th scope="col">ID</th>
+          <th scope="col">Department</th>
+          <th scope="col">Action</th>
+         
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">1</th>
+          <td>Ramesh H N</td>
+         
+          <td>
+            <a href="">Edit</a> &nbsp; &nbsp;
+            <a href="">Delete</a>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">2</th>
+          <td>Girish S K</td>
+         
+          <td>
+            <a href="">Edit</a> &nbsp; &nbsp;
+            <a href="">Delete</a>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">3</th>
+          <td>Amruth S O</td>
+    
+          <td>
+            <a href="">Edit </a> &nbsp; &nbsp;
+            <a href="">Delete</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+
+
+
+    
+        <nav aria-label="Page navigation example" class="next">
+          <ul class="pagination">
+            <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+            <li class="page-item"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <!-- footer -->
+    <div class="row">
+      <div class="col-12">
+
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

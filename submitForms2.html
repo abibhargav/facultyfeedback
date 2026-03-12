@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Faculty Feedback</title>
+
+    <style>
+      body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+}
+
+.feedback-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.questions {
+    text-align: left;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.rating {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 19px;
+}
+
+.rating input[type="radio"] {
+    margin-right: 5px;
+    }
+
+.buttons {
+    text-align: center;
+}
+
+.next-button,
+.submit-button {
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+hr{
+    opacity: 0.3;
+    margin-bottom: 30px;
+}
+@media (max-width: 768px) {
+    /* Add responsive CSS rules for smaller screens here */
+    .feedback-form {
+        /* Adjust styles for smaller screens */
+    }
+    /* Add more responsive styling as needed */
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Institution Name</h1>
+        <h2>Department Name :English</h2>
+        <h3>Faculty Name :Ramesh H N</h3>
+    </header>
+    <div class="feedback-form">
+        <div class="questions">
+            <h2>Feedback Questions</h2>
+
+
+
+
+
+            <form action="submitForms.php">
+
+                <label for="q1"><b>1 : What aspects of my performance as a student do you think I excel in?</b></label>
+                <div class="rating">
+                    1<input type="radio" name="q1" value="1">
+                    2<input type="radio" name="q1" value="2">
+                    3<input type="radio" name="q1" value="2">
+                    4<input type="radio" name="q1" value="2">
+                    5<input type="radio" name="q1" value="2">
+                    6<input type="radio" name="q1" value="2">
+                    7<input type="radio" name="q1" value="2">
+                    8<input type="radio" name="q1" value="2">
+                    9<input type="radio" name="q1" value="2">
+                    10<input type="radio" name="q1" value="2">
+                </div>
+                <hr>
+
+                <label for="q1"><b>2 : In what areas do you believe I could improve academically?</b></label>
+                <div class="rating">
+                    1<input type="radio" name="q2" value="1">
+                    2<input type="radio" name="q2" value="2">
+                    3<input type="radio" name="q2" value="2">
+                    4<input type="radio" name="q2" value="2">
+                    5<input type="radio" name="q2" value="2">
+                    6<input type="radio" name="q2" value="2">
+                    7<input type="radio" name="q2" value="2">
+                    8<input type="radio" name="q2" value="2">
+                    9<input type="radio" name="q2" value="2">
+                    10<input type="radio" name="q2" value="2">
+                </div>
+                <hr>
+
+
+                <label for="q1"><b>3 : Are there specific assignments or projects where you think I demonstrated particular strengths or weaknesses?</b>
+                </label>
+
+
+                <div class="rating">
+                    1<input type="radio" name="q3" value="1">
+                    2<input type="radio" name="q3" value="2">
+                    3<input type="radio" name="q3" value="2">
+                    4<input type="radio" name="q3" value="2">
+                    5<input type="radio" name="q3" value="2">
+                    6<input type="radio" name="q3" value="2">
+                    7<input type="radio" name="q3" value="2">
+                    8<input type="radio" name="q3" value="2">
+                    9<input type="radio" name="q3" value="2">
+                    10<input type="radio" name="q3" value="2">
+                </div>
+                <hr>
+
+
+
+                <label for="q1"><b>4 : How well do you think I engage in class discussions and contribute to a positive learning environment?</b>
+                </label>
+                <div class="rating">
+                    1<input type="radio" name="q4" value="1">
+                    2<input type="radio" name="q4" value="2">
+                    3<input type="radio" name="q4" value="2">
+                    4<input type="radio" name="q4" value="2">
+                    5<input type="radio" name="q4" value="2">
+                    6<input type="radio" name="q4" value="2">
+                    7<input type="radio" name="q4" value="2">
+                    8<input type="radio" name="q4" value="2">
+                    9<input type="radio" name="q4" value="2">
+                    10<input type="radio" name="q4" value="2">
+                </div>
+                <hr>
+
+                <label for="q1"><b>5 : Do you have any suggestions for how I can better prepare for class or exams?</b>
+                </label>
+                <div class="rating">
+                    1<input type="radio" name="q5" value="1">
+                    2<input type="radio" name="q5" value="2">
+                    3<input type="radio" name="q5" value="2">
+                    4<input type="radio" name="q5" value="2">
+                    5<input type="radio" name="q5" value="2">
+                    6<input type="radio" name="q5" value="2">
+                    7<input type="radio" name="q5" value="2">
+                    8<input type="radio" name="q5" value="2">
+                    9<input type="radio" name="q5" value="2">
+                    10<input type="radio" name="q5" value="2">
+                </div>
+                <hr>
+
+
+                <label for="q1"><b>6 : What resources or support services do you think would be beneficial for me to take advantage of to enhance my learning experience?</b>
+                </label>
+                <div class="rating">
+                    1<input type="radio" name="q6" value="1">
+                    2<input type="radio" name="q6" value="2">
+                    3<input type="radio" name="q6" value="2">
+                    4<input type="radio" name="q6" value="2">
+                    5<input type="radio" name="q6" value="2">
+                    6<input type="radio" name="q6" value="2">
+                    7<input type="radio" name="q6" value="2">
+                    8<input type="radio" name="q6" value="2">
+                    9<input type="radio" name="q6" value="2">
+                    10<input type="radio" name="q6" value="2">
+                </div>
+                <hr>
+
+
+                  <label for="q1"><b>7 : Can you provide any feedback on my time management and organization skills when it comes to coursework and deadlines?</b>
+                </label>
+                <div class="rating">
+                    1<input type="radio" name="q7" value="1">
+                    2<input type="radio" name="q7" value="2">
+                    3<input type="radio" name="q7" value="2">
+                    4<input type="radio" name="q7" value="2">
+                    5<input type="radio" name="q7" value="2">
+                    6<input type="radio" name="q7" value="2">
+                    7<input type="radio" name="q7" value="2">
+                    8<input type="radio" name="q7" value="2">
+                    9<input type="radio" name="q7" value="2">
+                    10<input type="radio" name="q7" value="2">
+                </div>
+                <hr>
+
+
+                  <label for="q1"><b>8 : Have you noticed any patterns in my study habits or learning style that might be hindering my progress?</b>
+                </label>
+                <div class="rating">
+                    1<input type="radio" name="q8" value="1">
+                    2<input type="radio" name="q8" value="2">
+                    3<input type="radio" name="q8" value="2">
+                    4<input type="radio" name="q8" value="2">
+                    5<input type="radio" name="q8" value="2">
+                    6<input type="radio" name="q8" value="2">
+                    7<input type="radio" name="q8" value="2">
+                    8<input type="radio" name="q8" value="2">
+                    9<input type="radio" name="q8" value="2">
+                    10<input type="radio" name="q8" value="2">
+                </div>
+                <hr>
+
+
+                  <label for="q1"><b>9 : Are there any opportunities for research, internships, or extracurricular activities that you believe align with my academic goals and interests?</b>
+                </label>
+                <div class="rating">
+                    1<input type="radio" name="q9" value="1">
+                    2<input type="radio" name="q9" value="2">
+                    3<input type="radio" name="q9" value="2">
+                    4<input type="radio" name="q9" value="2">
+                    5<input type="radio" name="q9" value="2">
+                    6<input type="radio" name="q9" value="2">
+                    7<input type="radio" name="q9" value="2">
+                    8<input type="radio" name="q9" value="2">
+                    9<input type="radio" name="q9" value="2">
+                    10<input type="radio" name="q9" value="2">
+                </div>
+                <hr>
+
+
+                  <label for="q1"><b>10 : Do you have any general advice or recommendations for my academic and professional development?</b></label>
+                <div class="rating">
+                    1<input type="radio" name="q10" value="1">
+                    2<input type="radio" name="q10" value="2">
+                    3<input type="radio" name="q10" value="2">
+                    4<input type="radio" name="q10" value="2">
+                    5<input type="radio" name="q10" value="2">
+                    6<input type="radio" name="q10" value="2">
+                    7<input type="radio" name="q10" value="2">
+                    8<input type="radio" name="q10" value="2">
+                    9<input type="radio" name="q10" value="2">
+                    10<input type="radio" name="q10" value="2">
+                </div>
+                <hr>
+            
+
+
+
+
+
+                <div class="buttons">
+                    <button class="next-button" type="button">Next</button>
+                    <button class="submit-button" type="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
